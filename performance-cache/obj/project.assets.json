@@ -340,6 +340,19 @@
         "runtime": {
           "bin/placeholder/Repository.dll": {}
         }
+      },
+      "Service/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "Repository": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Service.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Service.dll": {}
+        }
       }
     }
   },
@@ -872,6 +885,11 @@
       "type": "project",
       "path": "../Repository/Repository.csproj",
       "msbuildProject": "../Repository/Repository.csproj"
+    },
+    "Service/1.0.0": {
+      "type": "project",
+      "path": "../Service/Service.csproj",
+      "msbuildProject": "../Service/Service.csproj"
     }
   },
   "projectFileDependencyGroups": {
@@ -882,6 +900,7 @@
       "Microsoft.Extensions.Caching.Memory >= 9.0.11",
       "Newtonsoft.Json >= 13.0.4",
       "Repository >= 1.0.0",
+      "Service >= 1.0.0",
       "StackExchange.Redis >= 2.9.32"
     ]
   },
@@ -923,6 +942,9 @@
             },
             "D:\\GS2Microservices\\Repository\\Repository.csproj": {
               "projectPath": "D:\\GS2Microservices\\Repository\\Repository.csproj"
+            },
+            "D:\\GS2Microservices\\Service\\Service.csproj": {
+              "projectPath": "D:\\GS2Microservices\\Service\\Service.csproj"
             }
           }
         }
